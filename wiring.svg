@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="560" fill="#16131f"/>
+  <text x="450" y="44" fill="#ffffff" font-size="26" font-weight="700" text-anchor="middle">tiny coworker – wiring</text>
+  <text x="450" y="72" fill="#b9b3cc" font-size="15" text-anchor="middle">ESP32 DevKit  →  1.28" GC9A01 round display (7 jumper wires)</text>
+
+  <!-- ESP32 board -->
+  <rect x="70" y="110" width="230" height="390" rx="14" fill="#1f2a44" stroke="#5a6b96" stroke-width="2"/>
+  <rect x="120" y="130" width="130" height="90" rx="6" fill="#c9ccd6"/>
+  <text x="185" y="172" fill="#333" font-size="18" font-weight="700" text-anchor="middle">ESP32</text>
+  <text x="185" y="196" fill="#555" font-size="12" text-anchor="middle">DevKit V1</text>
+  <rect x="160" y="470" width="50" height="22" rx="3" fill="#9aa0ad"/>
+  <text x="185" y="522" fill="#8f89a8" font-size="12" text-anchor="middle">USB → laptop</text>
+
+  <!-- display -->
+  <circle cx="715" cy="270" r="105" fill="#0b0b10" stroke="#3d4a7a" stroke-width="10"/>
+  <circle cx="690" cy="255" r="14" fill="#7EDFFF"/>
+  <circle cx="740" cy="255" r="14" fill="#7EDFFF"/>
+  <path d="M700 292 q15 12 30 0" stroke="#FDBDE0" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <rect x="640" y="375" width="150" height="125" rx="8" fill="#2b3a6e" stroke="#5a6b96" stroke-width="2"/>
+  <text x="715" y="525" fill="#8f89a8" font-size="12" text-anchor="middle">GC9A01 240×240</text>
+
+  <!-- wires: ESP32 pin (left) to display pin (right) -->
+  <g font-size="15" font-weight="700">
+    <!-- rows -->
+    <g>
+      <circle cx="300" cy="250" r="6" fill="#ff5a5a"/><text x="285" y="255" fill="#fff" text-anchor="end">3V3</text>
+      <path d="M300 250 C470 250 520 390 640 390" stroke="#ff5a5a" stroke-width="5" fill="none"/>
+      <circle cx="640" cy="390" r="6" fill="#ff5a5a"/><text x="655" y="395" fill="#fff">VCC</text>
+    </g>
+    <g>
+      <circle cx="300" cy="285" r="6" fill="#9a9a9a"/><text x="285" y="290" fill="#fff" text-anchor="end">GND</text>
+      <path d="M300 285 C470 285 520 406 640 406" stroke="#9a9a9a" stroke-width="5" fill="none"/>
+      <circle cx="640" cy="406" r="6" fill="#9a9a9a"/><text x="655" y="411" fill="#fff">GND</text>
+    </g>
+    <g>
+      <circle cx="300" cy="320" r="6" fill="#ffd23f"/><text x="285" y="325" fill="#fff" text-anchor="end">G18</text>
+      <path d="M300 320 C470 320 520 422 640 422" stroke="#ffd23f" stroke-width="5" fill="none"/>
+      <circle cx="640" cy="422" r="6" fill="#ffd23f"/><text x="655" y="427" fill="#fff">SCL</text>
+    </g>
+    <g>
+      <circle cx="300" cy="355" r="6" fill="#4cd964"/><text x="285" y="360" fill="#fff" text-anchor="end">G23</text>
+      <path d="M300 355 C470 355 520 438 640 438" stroke="#4cd964" stroke-width="5" fill="none"/>
+      <circle cx="640" cy="438" r="6" fill="#4cd964"/><text x="655" y="443" fill="#fff">SDA</text>
+    </g>
+    <g>
+      <circle cx="300" cy="390" r="6" fill="#3fa9ff"/><text x="285" y="395" fill="#fff" text-anchor="end">G2</text>
+      <path d="M300 390 C470 390 520 454 640 454" stroke="#3fa9ff" stroke-width="5" fill="none"/>
+      <circle cx="640" cy="454" r="6" fill="#3fa9ff"/><text x="655" y="459" fill="#fff">DC</text>
+    </g>
+    <g>
+      <circle cx="300" cy="425" r="6" fill="#c77dff"/><text x="285" y="430" fill="#fff" text-anchor="end">G27</text>
+      <path d="M300 425 C470 425 520 470 640 470" stroke="#c77dff" stroke-width="5" fill="none"/>
+      <circle cx="640" cy="470" r="6" fill="#c77dff"/><text x="655" y="475" fill="#fff">CS</text>
+    </g>
+    <g>
+      <circle cx="300" cy="460" r="6" fill="#ff9f43"/><text x="285" y="465" fill="#fff" text-anchor="end">G4</text>
+      <path d="M300 460 C470 460 520 486 640 486" stroke="#ff9f43" stroke-width="5" fill="none"/>
+      <circle cx="640" cy="486" r="6" fill="#ff9f43"/><text x="655" y="491" fill="#fff">RST</text>
+    </g>
+  </g>
+</svg>
